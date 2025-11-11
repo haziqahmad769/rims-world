@@ -40,7 +40,7 @@ class ProductTransaction extends Model
         return $this->belongsTo(PromoCode::class, 'promo_code_id');
     }
 
-    public static function generateUniqeTrxId()
+    public static function generateUniqueTrxId()
     {
         $prefix = 'RW';
         do {
